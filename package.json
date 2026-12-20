@@ -1,0 +1,1 @@
+{"description":"One line from a toddler who accepts bedtime in five minutes but disputes how fast those minutes get counted.","license":"MIT","name":"turtle-slow-minutes","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
